@@ -85,12 +85,6 @@ export function Navbar() {
                 </a>
               );
             })}
-            <Button asChild variant="signal" size="lg" className="ml-1">
-              <a href={site.phoneHref}>
-                <Phone data-icon="inline-start" />
-                Hemen Ara
-              </a>
-            </Button>
           </nav>
 
           <Sheet open={open} onOpenChange={setOpen}>
