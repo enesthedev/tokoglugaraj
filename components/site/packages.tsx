@@ -4,14 +4,7 @@ import { Button } from "@/components/ui/button";
 import { packages, site } from "@/lib/content";
 import { SectionHeading } from "./section-heading";
 import { Reveal } from "./reveal";
-import { Equalizer, type BarsPreset } from "./equalizer";
-
-// Each tier is plotted as its own spectrum — the shape IS the difference.
-const PRESET: Record<string, BarsPreset> = {
-  "01": "giris",
-  "02": "performans",
-  "03": "yaris",
-};
+import { PowerGauge } from "./power-gauge";
 
 export function Packages() {
   return (
@@ -44,13 +37,13 @@ export function Packages() {
                 ) : null}
               </div>
 
-              {/* the tier's tuning signature */}
-              <div className="mt-4 overflow-hidden rounded-lg border border-white/8 bg-background px-3 py-2">
-                <Equalizer
-                  variant="mini"
-                  preset={PRESET[pkg.index] ?? "performans"}
-                  animate={false}
+              {/* the tier's power gauge */}
+              <div className="mt-4 flex justify-center rounded-lg border border-white/8 bg-background px-3 pt-4 pb-2">
+                <PowerGauge
+                  tier={pkg.tier}
+                  power={pkg.power}
                   id={`pkg-${pkg.index}`}
+                  className="max-w-[15rem]"
                 />
               </div>
 

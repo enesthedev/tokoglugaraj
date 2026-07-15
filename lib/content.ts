@@ -126,6 +126,10 @@ export type Pkg = {
   index: string;
   name: string;
   blurb: string;
+  /** Headline RMS power figure shown in the tier's power gauge. */
+  power: string;
+  /** Tier level 1–3 — how far the power gauge fills. */
+  tier: 1 | 2 | 3;
   specs: string[];
   featured?: boolean;
 };
@@ -134,12 +138,16 @@ export const packages: Pkg[] = [
   {
     index: "01",
     name: "Giriş",
+    power: "500W",
+    tier: 1,
     blurb: "Fabrika sesinden ilk büyük sıçrama. Günlük sürüş için temiz ve dolu bir ton.",
     specs: ["4 hoparlör yükseltme", "1 subwoofer · 500W", "2 kanal amfi", "1 yıl işçilik garantisi"],
   },
   {
     index: "02",
     name: "Performans",
+    power: "1.500W",
+    tier: 2,
     blurb: "Hem berraklık hem vuruş. Hafta sonu kaçamaklarının resmi ses kurgusu.",
     specs: [
       "Komponent ön sistem + tweeter",
@@ -153,6 +161,8 @@ export const packages: Pkg[] = [
   {
     index: "03",
     name: "Yarış",
+    power: "4.000W",
+    tier: 3,
     blurb: "Yarışma seviyesi SPL ve sahne. Sınırı zorlayanlar için tam kurgu.",
     specs: [
       "Çok yönlü komponent sahne",
