@@ -70,7 +70,7 @@ export function Navbar() {
                   href={item.href}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "spec relative rounded-md py-1 text-[0.72rem] outline-none transition-colors focus-visible:ring-2 focus-visible:ring-signal/40",
+                    "relative rounded-md py-1 text-sm font-medium tracking-tight outline-none transition-colors focus-visible:ring-2 focus-visible:ring-signal/40",
                     isActive ? "text-paper" : "text-steel hover:text-paper focus-visible:text-paper"
                   )}
                 >
