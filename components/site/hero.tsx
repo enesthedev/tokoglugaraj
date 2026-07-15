@@ -77,25 +77,18 @@ export function Hero() {
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button asChild variant="signal" size="xl" className="h-[3.25rem] gap-3">
+              <Button asChild variant="signal" size="xl" className="h-[3.25rem] px-7">
                 <a href={site.phoneHref}>
                   <Phone data-icon="inline-start" />
                   <span className="font-semibold">Hemen Ara</span>
-                  <span className="spec border-l border-white/25 pl-3 text-[0.82rem] tracking-normal">
-                    {site.phoneDisplay}
-                  </span>
                 </a>
               </Button>
-              <a
-                href={site.whatsappText}
-                target="_blank"
-                rel="noreferrer"
-                className="group inline-flex items-center gap-2 py-2 text-sm text-steel underline-offset-4 transition-colors hover:text-paper focus-visible:text-paper focus-visible:underline"
-              >
-                <WhatsappIcon className="size-4 fill-current" />
-                WhatsApp&apos;tan yaz
-                <span className="transition-transform group-hover:translate-x-0.5">→</span>
-              </a>
+              <Button asChild variant="glass" size="xl" className="h-[3.25rem] px-7">
+                <a href={site.whatsappText} target="_blank" rel="noreferrer">
+                  <WhatsappIcon className="size-5 fill-current" />
+                  <span className="font-semibold">WhatsApp&apos;tan Yaz</span>
+                </a>
+              </Button>
             </div>
           </div>
 
