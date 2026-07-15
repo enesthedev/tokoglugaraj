@@ -40,7 +40,7 @@ export const hero = {
   titleAccent: "Hisset",
   lead: "Fabrika hoparlörünün boğukluğu değil; koltuğunda hissettiğin temiz, kontrollü bir bas. Subwoofer, amfi, multimedya ve ses yalıtımını tek elden, işçilik garantisiyle kuruyoruz.",
   spec: "20Hz–20kHz · 4000W RMS · İşçilik garantili",
-  image: "/photos/hero.jpg", // PLACEHOLDER — swap in a real wide cabin shot
+  image: "/tokoglu-caddy.png", // real hero shot (2000×1000), statically imported in hero.tsx
 } as const;
 
 export const stats = [

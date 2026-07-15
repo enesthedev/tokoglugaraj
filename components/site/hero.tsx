@@ -1,9 +1,10 @@
+import Image from "next/image";
 import { Phone, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { hero, site } from "@/lib/content";
 import { Equalizer } from "./equalizer";
-import { PlaceholderImage } from "./placeholder-image";
 import { WhatsappIcon } from "./icons";
+import heroPhoto from "@/public/tokoglu-caddy.png";
 
 /**
  * The thesis. A full-bleed dark cabin shot (placeholder for now), a scrim that
@@ -17,18 +18,26 @@ export function Hero() {
       id="top"
       className="relative flex min-h-[92vh] flex-col justify-end overflow-hidden"
     >
-      {/* full-bleed photo (placeholder) with a slow cinematic push */}
-      <div aria-hidden className="absolute inset-0">
-        <PlaceholderImage photo={hero.image} intensity="high" className="ken-burns" />
+      {/* full-bleed cinematic photo with a slow push — the white Caddy at night */}
+      <div aria-hidden className="absolute inset-0 overflow-hidden bg-[#0a0b0d]">
+        <Image
+          src={heroPhoto}
+          alt=""
+          fill
+          priority
+          placeholder="blur"
+          sizes="100vw"
+          className="ken-burns object-cover object-[72%_center]"
+        />
       </div>
 
-      {/* scrims — darken bottom + left so the copy reads, keep the top airy */}
+      {/* scrims — darken the top (nav legibility), left (copy) and bottom (headline) */}
       <div
         aria-hidden
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(to top, var(--bg) 4%, color-mix(in oklch, var(--bg) 70%, transparent) 34%, transparent 72%), linear-gradient(to right, color-mix(in oklch, var(--bg) 82%, transparent), transparent 60%)",
+            "linear-gradient(to bottom, color-mix(in oklch, var(--bg) 60%, transparent), transparent 20%), linear-gradient(to top, var(--bg) 4%, color-mix(in oklch, var(--bg) 72%, transparent) 36%, transparent 74%), linear-gradient(to right, color-mix(in oklch, var(--bg) 84%, transparent) 8%, transparent 62%)",
         }}
       />
 
