@@ -1,4 +1,9 @@
-<p align="center"><img src="public/tokoglu-garaj.png" alt="Tokoğlu Garaj logo" width="160"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-white-text.png">
+    <img src=".github/assets/logo.png" alt="Tokoğlu Garaj logo" width="240">
+  </picture>
+</p>
 
 <h1 align="center">Tokoğlu Garaj</h1>
 
